@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaitanya Bhosale | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+overflow-x:hidden;
+}
+
+/* Particle background */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+}
+
+nav h2{
+color:#00ffff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:15px;
+}
+
+/* Hero */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero img{
+width:160px;
+height:160px;
+border-radius:50%;
+border:3px solid #00ffff;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero span{
+color:#00ffff;
+}
+
+/* Resume Button */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#00ffff;
+color:black;
+border-radius:25px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Sections */
+
+section{
+padding:60px 10%;
+}
+
+h2{
+color:#00ffff;
+margin-bottom:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+margin-bottom:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+margin-top:40px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+<h2>Chaitanya</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<div class="hero">
+
+<img src="profile.jpg" alt="profile">
+
+<h1>Hi I'm <span>Chaitanya Bhosale</span></h1>
+
+<p>Civil Engineering Student | Future IAS Officer</p>
+
+<a class="btn" href="resume.pdf" download>Download Resume</a>
+
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+I am Chaitanya Bhosale, a first year Civil Engineering student at MIT Academy of Engineering, Alandi. 
+I am passionate about engineering, learning new technologies, and developing technical skills. 
+After completing my Civil Engineering degree, my goal is to prepare for UPSC and become an IAS officer to serve the nation.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="card">
+<ul>
+<li>AutoCAD</li>
+<li>AutoFusion</li>
+<li>C Programming</li>
+<li>Python Programming</li>
+</ul>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card">
+
+<p>
+Smoke Detector Project – Built with my team during the ESES project. 
+The project focuses on detecting smoke and providing an early alert system for fire safety.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Certifications</h2>
+
+<div class="card">
+
+<p>COSCO Certification</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p>📞 Mobile: 9561469033</p>
+
+<p>📧 Email: chaitanyabhosale0406@gmail.com</p>
+
+<p>📷 Instagram: 
+<a href="https://instagram.com/_exotic.chaitanya" target="_blank" style="color:#00ffff;">
+_exotic.chaitanya
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Chaitanya Bhosale | Portfolio</p>
+
+</footer>
+
+<!-- Particles JS -->
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+
+particlesJS("particles-js",{
+
+particles:{
+
+number:{value:80},
+
+size:{value:3},
+
+move:{speed:2},
+
+line_linked:{
+enable:true,
+distance:150
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
